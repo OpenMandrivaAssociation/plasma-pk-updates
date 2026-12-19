@@ -1,9 +1,9 @@
 Name:		plasma-pk-updates
 Version:	0.3.2
-Release:	1
+Release:	2
 Summary:	Plasma applet for system updates using PackageKit
 License:	GPLv2+
-URL:		https://cgit.kde.org/plasma-pk-updates.git
+URL:		https://invent.kde.org/system/plasma-pk-updates
 # Git snapshot
 # git clone git://anongit.kde.org/plasma-pk-updates.git; cd plasma-pk-updates
 # git archive --prefix=plasma-pk-updates-%{version}/ %{commit0} | xz -9 > ../plasma-pk-updates-%{version}-%{shortcommit0}.tar.xz
